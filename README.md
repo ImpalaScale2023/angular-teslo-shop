@@ -57,3 +57,27 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+## environments
+
+ng g environments
+
+//QUE ES SLUG
+//es un texto que viene después del nombre de dominio y hace parte del enlace que conduce hacia tu contenido.
+
+//Caarrusel
+https://swiperjs.com/
+
+npm install swiper
+
+toSignal convierte un observable a una señal
+
+
+
+PARA UN MAnejo optiono del cache
+
+https://tanstack.com/query/latest/docs/framework/angular/overview
+
+//Conmputed  Se usa para calcular un valor automáticamente en base a otros signals.
+//Se vuelve a ejecutar solo cuando alguno de sus signals dependientes cambia.
